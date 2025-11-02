@@ -1,0 +1,24 @@
+name,category,cuisine,tags,allergens,kcal,protein_g,carb_g,fat_g,per_grams
+Oats (dry),breakfast,western,"veg,vegan",,389,16.9,66.3,6.9,100
+Idli,breakfast,south_indian,"veg",gluten,60,2.0,12.0,0.4,40
+Dosa,breakfast,south_indian,"veg",gluten,168,3.0,28.0,4.0,80
+Upma,breakfast,south_indian,"veg",gluten,180,5.0,30.0,5.0,100
+Boiled Egg,protein,global,"eggs",eggs,155,13.0,1.1,11.0,100
+Paneer (cottage cheese),protein,indian,"veg",dairy,296,20.0,6.0,22.0,100
+Tofu,protein,asian,"veg,vegan",soy,76,8.0,1.9,4.8,100
+Chana (boiled),protein,indian,"veg,vegan",,164,8.9,27.4,2.6,100
+Rajma (boiled),protein,indian,"veg,vegan",,127,8.7,22.8,0.5,100
+Plain Curd (Dahi),dairy,indian,"veg",dairy,61,3.5,4.7,3.3,100
+Brown Rice (cooked),grain,indian,"veg,vegan",,123,2.7,25.6,1.0,100
+White Rice (cooked),grain,indian,"veg,vegan",,130,2.4,28.0,0.3,100
+Roti (wheat),grain,indian,"veg",gluten,120,3.0,18.0,3.0,50
+Mixed Veg Curry,veg,indian,"veg,vegan",,85,3.0,10.0,3.0,100
+Palak Paneer,veg,indian,"veg",dairy,180,10.0,7.0,12.0,150
+Dal Tadka,protein,indian,"veg,vegan",,130,7.0,18.0,4.0,150
+Grilled Chicken,protein,global,"nonveg",,239,27.0,0.0,14.0,100
+Fish Curry,protein,indian,"nonveg",,150,18.0,3.0,6.0,120
+Fruit Salad (no sugar),fruit,global,"veg,vegan",,50,0.8,13.0,0.2,100
+Banana,fruit,global,"veg,vegan",,89,1.1,23.0,0.3,100
+Peanut (roasted),snack,global,"veg,vegan",peanut,567,25.8,16.1,49.2,100
+Almonds,snack,global,"veg,vegan",tree_nut,579,21.2,21.7,49.9,100
+Olive Oil,condiment,global,"veg,vegan",,884,0,0,100,100
